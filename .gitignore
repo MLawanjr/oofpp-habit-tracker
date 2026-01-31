@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+.vscode/
+*.pyc
+habits.json
+# If you create distribution files
+dist/
+build/
+*.egg-info/

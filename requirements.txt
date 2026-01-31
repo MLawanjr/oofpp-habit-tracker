@@ -1,0 +1,4 @@
+# No external third-party packages required by this project.
+# If you add dependencies, pin them here, e.g.:
+# click==8.1.7
+# pytest==7.4.0
